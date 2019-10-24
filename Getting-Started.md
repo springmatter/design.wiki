@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Install
 ```
 npm install @springmatter/components
