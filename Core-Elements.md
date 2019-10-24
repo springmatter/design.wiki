@@ -1,4 +1,3 @@
-# Core Elements
 These elements help us to keep our user experiences orderly and visually familiar.
 
 ## Spacing
