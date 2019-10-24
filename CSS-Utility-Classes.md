@@ -1,35 +1,7 @@
 # CSS Utility Classes
-We provide a set of CSS utility classes that allow us to quickly develop and tweak layout. If you are unfamiliar with CSS utility classes here is a [brief explanation](https://tailwindcss.com/docs/utility-first). Here is a full list of the utility classes we provide:
+We provide a set of CSS utility classes that allow us to quickly develop and tweak layout. If you are unfamiliar with CSS utility classes here is a [brief explanation](https://tailwindcss.com/docs/utility-first). It is not necessary to use these classes in your implementation, they are only here to help. If you prefer not to use them we recommend using [Vue scoped styles](https://vue-loader.vuejs.org/guide/scoped-css.html) which work out of the box with Vue CLI 3. You can also use a combination of utility classes and scoped styles. 
 
-### Flexbox
-```css
-.items-stretch { align-items: stretch; }
-.items-start { align-items: flex-start; }
-.items-center { align-items: center; }
-.items-end { align-items: flex-end; }
-.items-baseline { align-items: baseline; }
-
-.justify-start { justify-content: flex-start; }
-.justify-center { justify-content: center; }
-.justify-end { justify-content: flex-end; }
-.justify-between { justify-content: space-between; }
-.justify-around { justify-content: space-around; }
-
-.flex-row { flex-direction: row; }
-.flex-row-reverse { flex-direction: row-reverse; }
-.flex-col { flex-direction: column; }
-.flex-col-reverse { flex-direction: column-reverse; }
-
-.flex-grow { flex-grow: 1; }
-.flex-grow-0 { flex-grow: 0; }
-
-.flex-shrink { flex-shrink: 1; }
-.flex-shrink-0 { flex-shrink: 0; }
-
-.flex-no-wrap { flex-wrap: nowrap; }
-.flex-wrap { flex-wrap: wrap; }
-.flex-wrap-reverse { flex-wrap: wrap-reverse; }
-```
+Here is a full list of the utility classes we provide:
 
 ### Display
 ```css
@@ -95,6 +67,15 @@ We provide a set of CSS utility classes that allow us to quickly develop and twe
 .w-screen { width: 100vw; }
 ```
 
+### Position
+```css
+.static { position: static; }
+.fixed { position: fixed; }
+.absolute { position: absolute; }
+.relative { position: relative; }
+.sticky { position: sticky; }
+```
+
 ### Top/Right/Bottom/Left
 ```css
 .inset-0 { top: 0; right: 0; bottom: 0; left: 0; }
@@ -111,28 +92,6 @@ We provide a set of CSS utility classes that allow us to quickly develop and twe
 .bottom-auto { bottom: auto; }
 .left-auto { left: auto; }
 .right-auto { right: auto; }
-```
-
-### Position
-```css
-.static { position: static; }
-.fixed { position: fixed; }
-.absolute { position: absolute; }
-.relative { position: relative; }
-.sticky { position: sticky; }
-```
-
-### Text
-```css
-.text-left { text-align: left; }
-.text-center { text-align: center; }
-.text-right { text-align: right; }
-.text-justify { text-align: justify; }
-
-.uppercase { text-transform: uppercase; }
-.lowercase { text-transform: lowercase; }
-.capitalize { text-transform: capitalize; }
-.normal-case { text-transform: none; }
 ```
 
 ### Z Index
@@ -176,4 +135,47 @@ Instead of a number after the dash you can use `px` for 1px margins. This will w
 Lastly, margins can also take `auto` instead of a number. This will work with all modifiers:
 ```css
 .m-auto .ml-auto .mx-auto
+```
+
+### Text
+```css
+.text-left { text-align: left; }
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+.text-justify { text-align: justify; }
+
+.uppercase { text-transform: uppercase; }
+.lowercase { text-transform: lowercase; }
+.capitalize { text-transform: capitalize; }
+.normal-case { text-transform: none; }
+```
+
+### Flexbox
+```css
+.items-stretch { align-items: stretch; }
+.items-start { align-items: flex-start; }
+.items-center { align-items: center; }
+.items-end { align-items: flex-end; }
+.items-baseline { align-items: baseline; }
+
+.justify-start { justify-content: flex-start; }
+.justify-center { justify-content: center; }
+.justify-end { justify-content: flex-end; }
+.justify-between { justify-content: space-between; }
+.justify-around { justify-content: space-around; }
+
+.flex-row { flex-direction: row; }
+.flex-row-reverse { flex-direction: row-reverse; }
+.flex-col { flex-direction: column; }
+.flex-col-reverse { flex-direction: column-reverse; }
+
+.flex-grow { flex-grow: 1; }
+.flex-grow-0 { flex-grow: 0; }
+
+.flex-shrink { flex-shrink: 1; }
+.flex-shrink-0 { flex-shrink: 0; }
+
+.flex-no-wrap { flex-wrap: nowrap; }
+.flex-wrap { flex-wrap: wrap; }
+.flex-wrap-reverse { flex-wrap: wrap-reverse; }
 ```
