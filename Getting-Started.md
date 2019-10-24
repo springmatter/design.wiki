@@ -1,3 +1,5 @@
+`@springmatter/components` requires Vue CLI 3 to work properly. We recommend you install via npm.
+
 ## Install
 ```
 npm install @springmatter/components
