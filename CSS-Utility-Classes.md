@@ -37,7 +37,7 @@ Here is a full list of the utility classes we provide:
 ```
 
 ### Width
-(yes Github highlights the fraction classes in red, but they will work)
+(Yes, Github highlights the fraction classes in red, but they will work)
 ```css
 .w-0 { width: 0; }
 .w-1 { width: 4px; }
