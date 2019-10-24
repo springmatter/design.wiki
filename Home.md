@@ -1,1 +1,1 @@
-Welcome to the Springmatter Design System documentation
+Welcome to the Springmatter Design System wiki. Here you can find more detailed documentation of our packages.
