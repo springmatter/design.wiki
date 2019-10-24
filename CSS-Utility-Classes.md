@@ -1,4 +1,3 @@
-# CSS Utility Classes
 We provide a set of CSS utility classes that allow us to quickly develop and tweak layout. If you are unfamiliar with CSS utility classes here is a [brief explanation](https://tailwindcss.com/docs/utility-first). It is not necessary to use these classes in your implementation, they are only here to help. If you prefer not to use them we recommend using [Vue scoped styles](https://vue-loader.vuejs.org/guide/scoped-css.html) which work out of the box with Vue CLI 3. You can also use a combination of utility classes and scoped styles. 
 
 Here is a full list of the utility classes we provide:
