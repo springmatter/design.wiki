@@ -1,4 +1,4 @@
-### [@springmatter/components](https://github.com/springmatter/design/tree/master/components)
+### [Components](https://github.com/springmatter/design/tree/master/components)
 * [Getting Started](https://github.com/springmatter/design/wiki/Getting-Started)
 * [Core Elements](https://github.com/springmatter/design/wiki/Core-Elements)
 * [CSS Utility Classes](https://github.com/springmatter/design/wiki/CSS-Utility-Classes)
@@ -14,4 +14,4 @@
   * [SmLoading](https://github.com/springmatter/design/wiki/SmLoading)
   * [SmTag](https://github.com/springmatter/design/wiki/SmTag)
 
-### [@springmatter/dataviz](https://github.com/springmatter/design/tree/master/dataviz)
+### [Dataviz](https://github.com/springmatter/design/tree/master/dataviz)
