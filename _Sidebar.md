@@ -1,7 +1,7 @@
 ### [Components](https://github.com/springmatter/design/wiki/Components)
 * [Getting Started](https://github.com/springmatter/design/wiki/Getting-Started)
 * [Core Elements](https://github.com/springmatter/design/wiki/Core-Elements)
-* [Utility Classes](https://github.com/springmatter/design/wiki/Utility-Classes)
+* [CSS Utility Classes](https://github.com/springmatter/design/wiki/CSS-Utility-Classes)
 * [Layout Components](https://github.com/springmatter/design/wiki/Layout-Components)
   * [SmApp](https://github.com/springmatter/design/wiki/SmApp)
   * [SmColumnBox](https://github.com/springmatter/design/wiki/SmColumnBox)
