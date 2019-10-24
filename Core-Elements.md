@@ -1,4 +1,5 @@
 # Core Elements
+These elements help us to keep our user experiences orderly and visually familiar.
 
 ## Spacing
 We adhere to an 8px spacing scheme, which means that in general we try to make all of our margins, padding, widths and heights divisible by 8. For smaller spaces, multiples of 4 are acceptible. The type scale can be easily adhered to when using [css utility classes](https://github.com/springmatter/design/wiki/CSS-Utility-Classes):
