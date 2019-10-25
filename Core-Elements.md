@@ -1,7 +1,9 @@
 These elements help us to keep our user experiences attractive and consistent.
 
 ## Spacing
-We adhere to an 8px spacing scheme, which means that in general we try to make all of our margins, padding, widths and heights divisible by 8. For smaller spaces, multiples of 4 are acceptible. The scale can be easily adhered to when using [css utility classes](https://github.com/springmatter/design/wiki/CSS-Utility-Classes):
+We adhere to an 8px spacing scheme, which means that in general we try to make all of our margins, padding, widths and heights divisible by 8. For smaller spaces, multiples of 4 are acceptible.
+
+The scale can be easily adhered to when using [css utility classes](https://github.com/springmatter/design/wiki/CSS-Utility-Classes):
 
 | Scale | Utility example |
 | ----- | --------------- |
@@ -18,7 +20,6 @@ We adhere to an 8px spacing scheme, which means that in general we try to make a
 | 56px | `m-9` |
 | 64px | `m-10` |
 | (n * 8)px | Use custom CSS |
-
 ## Colors
 We have a minimal set of colors to help with various visual cues. Each color has a corresponding CSS custom property.
 
@@ -27,7 +28,6 @@ We have a minimal set of colors to help with various visual cues. Each color has
 | ![primary](https://user-images.githubusercontent.com/4454291/67504816-1e743d00-f658-11e9-9390-ec3e95743a0d.jpg)  | `var(--primary)` |
 | ![primary-hover](https://user-images.githubusercontent.com/4454291/67505914-203f0000-f65a-11e9-9cfe-7222454521b0.jpg) | `var(--primary-hover)` |
 | ![secondary](https://user-images.githubusercontent.com/4454291/67504825-216f2d80-f658-11e9-92ff-abdadd035550.jpg) | `var(--secondary)` |
-| ![secondary-hover](https://user-images.githubusercontent.com/4454291/67505916-20d79680-f65a-11e9-83c5-e3885e75e6e4.jpg) | `black` |
 | ![error](https://user-images.githubusercontent.com/4454291/67504835-2338f100-f658-11e9-8c9d-7c26bea18987.jpg) | `var(--error)` |
 | ![success](https://user-images.githubusercontent.com/4454291/67504840-2502b480-f658-11e9-96e6-1484fa78fbea.jpg)  | `var(--success)` |
 | ![highlight](https://user-images.githubusercontent.com/4454291/67504844-26cc7800-f658-11e9-9217-7b35e9e15f1a.jpg) | `var(--highlight)` |
@@ -40,7 +40,7 @@ We have a minimal set of colors to help with various visual cues. Each color has
 
 
 ## Typography
-We have set defaults for common HTML typography elements. All of our typography elements have 0 margins and altered line-height. We rely on the line-height of these tags to conform with our 8px spacing system. In general, the user of the system should almost never declare custom typography rules in their CSS. For 99% of use cases on of our pre-styled elements should do the trick.
+We have set defaults for common HTML typography elements. All of our typography elements have 0 margins and altered line-height. We rely on the line-height of these tags to conform with our 8px spacing system. In general, the user of the system should almost never declare custom typography rules in their CSS. For 99% of use cases one of our pre-styled elements should do the trick.
 
 ![typography-scale](https://user-images.githubusercontent.com/4454291/67506831-c8a19400-f65b-11e9-98f3-a760ffa097e4.jpg)
 
