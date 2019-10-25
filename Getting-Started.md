@@ -6,11 +6,12 @@ npm install @springmatter/components
 ```
 
 ## Import
-Import the components into your main file and register the components. This must be done before calling `new Vue()`, and it will also automatically include our CSS files.
-
+Import the components into your main file and register the them. This must be done before calling `new Vue()`.
 ```js
 import components from "@springmatter/components";
-for (let c of components) { Vue.component(c.name, c); }
+for (let c of components) {
+  Vue.component(c.name, c);
+}
 
 new Vue({ ... });
 ```
