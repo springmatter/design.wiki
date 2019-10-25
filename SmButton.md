@@ -19,4 +19,5 @@
 If no kind is specified `SmButton` acts as a simple clickable wrapper. If you have a clickable item on your page that is not a link, we highly recommend you wrap it inside a button. This makes it easier for screen readers to determine that the element is clickable, and also automatically provides a focus outline.
 
 Here's what the buttons look like:
-![buttons](https://user-images.githubusercontent.com/4454291/67585190-0fa38e00-f71d-11e9-9c14-60f2c2a06096.jpg)
+
+![buttons](https://user-images.githubusercontent.com/4454291/67585401-732dbb80-f71d-11e9-97bc-dc75a365048b.jpg)
