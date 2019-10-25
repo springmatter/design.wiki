@@ -15,3 +15,4 @@
   * [SmTag](https://github.com/springmatter/design/wiki/SmTag)
 
 ### Dataviz
+* [Getting Started](https://github.com/springmatter/design/wiki/Getting-Started-Dataviz)
