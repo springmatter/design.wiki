@@ -22,3 +22,13 @@ You can supply `SmCard` with an optional `title`, `subtitle`, or `sidetitle` whi
 If you put an `SmCard` inside of an `SmButton` or an `<a>`, it will automatically display a pointer cursor and a blue border on hover. This is useful when you have a list of cards that link to other pages.
 
 If you use the `modal` prop, `SmCard` will display as a modal above all other content. It is the user's responsibility to show and hide the modal. It is best to use a boolean variable in your component's data object coupled with a simple `v-if` directive directly on the `SmCard`
+
+Here's what basic cards look like:
+
+![cards](https://user-images.githubusercontent.com/4454291/67586946-cfdea580-f720-11e9-98aa-da98d98684fc.jpg)
+
+And here's some examples of cards in the wild:
+
+![cards1](https://user-images.githubusercontent.com/4454291/67587213-614e1780-f721-11e9-849c-dedd766fe731.jpg)
+![cards2)](https://user-images.githubusercontent.com/4454291/67587216-657a3500-f721-11e9-8c05-c026f43577ee.jpg)
+![cards3](https://user-images.githubusercontent.com/4454291/67587218-66ab6200-f721-11e9-91d7-fd439030bb7e.jpg)
