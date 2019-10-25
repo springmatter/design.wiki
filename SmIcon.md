@@ -4,10 +4,10 @@
 
 | Prop | Required | Type | Valid | Description |
 | ---- | ---------| ---- | ----- | ----------- |
-| `name` | no | String | Exact name of an icon from [Feather Icons](feathericons.com) | Determines the icon to be displayed |
+| `name` | no | String | Exact name of an icon from [Feather Icons](https://feathericons.com) | Determines the icon to be displayed |
 | `size` | no | String | `s` `m` `l` | Determines the size of the icon |
 
-`SmIcon` uses the open source icon set [Feather Icons](feathericons.com) in the background. Their website contains a full list of icons and their names for reference. The icons get put in as inline svg, which means we are still able to alter their stroke color if we desire. This is useful for making red warning icons for example.
+`SmIcon` uses the open source icon set [Feather Icons](https://feathericons.com) in the background. Their website contains a full list of icons and their names for reference. The icons get put in as inline svg, which means we are still able to alter their stroke color if we desire. This is useful for making red warning icons for example.
 
 They come in three sizes but default to medium, which should cover most use cases.
 
