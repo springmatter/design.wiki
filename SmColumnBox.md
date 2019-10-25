@@ -14,6 +14,8 @@
 
 The slots are simply named `right` and `left`. The side bars will grow or shrink depending on their contents. A common use case is to use an [`<SmCard>`](https://github.com/springmatter/design/wiki/SmCard) with a fixed width. The main content area will always fill any space left over by the side bars.
 
+All box-model dimensions of `SmColumnBox` can be styled directly, and it can be put inside any other layout element.
+
 Here's what it looks like with an `<SmCard>` in each side bar:
 
 ![column box example](https://user-images.githubusercontent.com/4454291/67578671-f399ef80-f710-11e9-9bbf-2f28e61ff37b.jpg)
