@@ -1,1 +1,1 @@
-These components provide special layout functionality and are typically containers for other components. They can be mixed and matched. Any given layout made with the system will usually contain 1-3 of them.
+These components provide special layout functionality and are typically containers for other components. They can be mixed and matched. Any given layout made with the system will usually use 1-3 of them.
