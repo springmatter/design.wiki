@@ -20,23 +20,23 @@ We adhere to an 8px spacing scheme, which means that in general we try to make a
 | (n * 8)px | Use custom CSS |
 
 ## Colors
-We have a minimal set of colors to help with various visual cues. Each color has a name that can be used in our [utility classes](#utilities) and also has a corresponding CSS custom property.
+We have a minimal set of colors to help with various visual cues. Each color has a corresponding CSS custom property.
 
-| Color | Name | CSS | Utility example |
+| Color | CSS |
 | ----- | ---- | ------------------ | --------------- |
-| ![primary](https://user-images.githubusercontent.com/4454291/67504816-1e743d00-f658-11e9-9390-ec3e95743a0d.jpg) | Primary | `var(--primary)` | `bg-primary` |
-| ![primary-hover](https://user-images.githubusercontent.com/4454291/67505914-203f0000-f65a-11e9-9cfe-7222454521b0.jpg) | Primary-hover | `var(--primary-hover)` | `bg-primary-hover` |
-| ![secondary](https://user-images.githubusercontent.com/4454291/67504825-216f2d80-f658-11e9-92ff-abdadd035550.jpg) | Secondary | `var(--secondary)` | `bg-secondary` |
-| ![secondary-hover](https://user-images.githubusercontent.com/4454291/67505916-20d79680-f65a-11e9-83c5-e3885e75e6e4.jpg) | Secondary-hover | `black` | `bg-secondary-hover` |
-| ![error](https://user-images.githubusercontent.com/4454291/67504835-2338f100-f658-11e9-8c9d-7c26bea18987.jpg) | Error | `var(--error)` | `bg-error` |
-| ![success](https://user-images.githubusercontent.com/4454291/67504840-2502b480-f658-11e9-96e6-1484fa78fbea.jpg) | Success | `var(--success)` | `bg-success` |
-| ![highlight](https://user-images.githubusercontent.com/4454291/67504844-26cc7800-f658-11e9-9217-7b35e9e15f1a.jpg) | Highlight | `var(--highlight)` | `bg-highlight` |
-| ![white](https://user-images.githubusercontent.com/4454291/67505913-203f0000-f65a-11e9-94eb-52b1329e2b9a.jpg) | White | `white` | `bg-white` |
-| ![Gray 1](https://user-images.githubusercontent.com/4454291/67505909-203f0000-f65a-11e9-9be8-0e786ed095f2.jpg) | Gray 1 | `var(--gray-1)` | `bg-gray-1` |
-| ![Gray 2](https://user-images.githubusercontent.com/4454291/67505910-203f0000-f65a-11e9-960a-6ad9631fab36.jpg) | Gray 2 | `var(--gray-2)` | `bg-gray-2` |
-| ![Gray 3](https://user-images.githubusercontent.com/4454291/67505911-203f0000-f65a-11e9-9569-a908bb85af26.jpg) | Gray 3 | `var(--gray-3)` | `bg-gray-3` |
-| ![Gray 4](https://user-images.githubusercontent.com/4454291/67505912-203f0000-f65a-11e9-88aa-89a4342af8dc.jpg) | Gray 4 | `var(--gray-4)` | `bg-gray-4` |
-| ![Black](https://user-images.githubusercontent.com/4454291/67505908-1fa66980-f65a-11e9-8736-80e37f9599de.jpg) | Black | `black` | `bg-black` |
+| ![primary](https://user-images.githubusercontent.com/4454291/67504816-1e743d00-f658-11e9-9390-ec3e95743a0d.jpg)  | `var(--primary)` |
+| ![primary-hover](https://user-images.githubusercontent.com/4454291/67505914-203f0000-f65a-11e9-9cfe-7222454521b0.jpg) | `var(--primary-hover)` |
+| ![secondary](https://user-images.githubusercontent.com/4454291/67504825-216f2d80-f658-11e9-92ff-abdadd035550.jpg) | `var(--secondary)` |
+| ![secondary-hover](https://user-images.githubusercontent.com/4454291/67505916-20d79680-f65a-11e9-83c5-e3885e75e6e4.jpg) | `black` |
+| ![error](https://user-images.githubusercontent.com/4454291/67504835-2338f100-f658-11e9-8c9d-7c26bea18987.jpg) | `var(--error)` |
+| ![success](https://user-images.githubusercontent.com/4454291/67504840-2502b480-f658-11e9-96e6-1484fa78fbea.jpg)  | `var(--success)` |
+| ![highlight](https://user-images.githubusercontent.com/4454291/67504844-26cc7800-f658-11e9-9217-7b35e9e15f1a.jpg) | `var(--highlight)` |
+| ![white](https://user-images.githubusercontent.com/4454291/67505913-203f0000-f65a-11e9-94eb-52b1329e2b9a.jpg) | `white` |
+| ![Gray 1](https://user-images.githubusercontent.com/4454291/67505909-203f0000-f65a-11e9-9be8-0e786ed095f2.jpg) | `var(--gray-1)` |
+| ![Gray 2](https://user-images.githubusercontent.com/4454291/67505910-203f0000-f65a-11e9-960a-6ad9631fab36.jpg) | `var(--gray-2)` |
+| ![Gray 3](https://user-images.githubusercontent.com/4454291/67505911-203f0000-f65a-11e9-9569-a908bb85af26.jpg) | `var(--gray-3)` |
+| ![Gray 4](https://user-images.githubusercontent.com/4454291/67505912-203f0000-f65a-11e9-88aa-89a4342af8dc.jpg) | `var(--gray-4)` |
+| ![Black](https://user-images.githubusercontent.com/4454291/67505908-1fa66980-f65a-11e9-8736-80e37f9599de.jpg) | `black` |
 
 
 ## Typography
