@@ -13,7 +13,7 @@ The header will always have `height: 64px;` and `padding: 16px;`, and should onl
 
 The content box has no styling other than padding, so if you'd like to use special layout within it (like flexbox), you simply need to wrap your content in a flexbox element with `width: 100%;`.
 
-All box-model dimensions of `SmScrollBox` element can be styled directly, and it can be put inside any other layout element.
+All box-model dimensions of `SmScrollBox` can be styled directly, and it can be put inside any other layout element.
 
 Here's what it looks like:
 
