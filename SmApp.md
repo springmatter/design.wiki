@@ -1,4 +1,3 @@
-Typical usage:
 ```html
 <SmApp :links="links" :logoSrc="logoSrc" />
 ```
