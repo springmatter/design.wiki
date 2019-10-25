@@ -23,7 +23,7 @@ We adhere to an 8px spacing scheme, which means that in general we try to make a
 We have a minimal set of colors to help with various visual cues. Each color has a corresponding CSS custom property.
 
 | Color | CSS |
-| ----- | ---- | ------------------ | --------------- |
+| ----- | ---- |
 | ![primary](https://user-images.githubusercontent.com/4454291/67504816-1e743d00-f658-11e9-9390-ec3e95743a0d.jpg)  | `var(--primary)` |
 | ![primary-hover](https://user-images.githubusercontent.com/4454291/67505914-203f0000-f65a-11e9-9cfe-7222454521b0.jpg) | `var(--primary-hover)` |
 | ![secondary](https://user-images.githubusercontent.com/4454291/67504825-216f2d80-f658-11e9-92ff-abdadd035550.jpg) | `var(--secondary)` |
