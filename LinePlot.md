@@ -16,5 +16,7 @@
 | `yLabels` | yes | String | any strings | Identifies labels for each yValues array in the same indexed order |
 | `dualAxis` | no | Boolean | `dualAxis` | Flag for creating two 'y' axes |
 
+The dualAxis flag has limited functionality, requiring that there are only two lines defined. LinePlot also includes functionality for tooltips upon hover. 
+
 The following image is a screenshot for the code sample above. 
 ![LinePlot Example](https://user-images.githubusercontent.com/26697716/67722087-a5a21780-f9ae-11e9-90e7-b690dfe0a185.png)
