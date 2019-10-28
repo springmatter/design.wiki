@@ -1,6 +1,9 @@
-## Install 
-'''npm install @springmatter/dataviz'''
+This package includes generalizable data visualizations in encapsulated components. 
 
+## Install 
+```
+npm install @springmatter/dataviz
+```
 ## Import
 Import the components into your main file and register the them. This must be done before calling `new Vue()`.
 ```js
