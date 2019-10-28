@@ -1,4 +1,4 @@
-This package includes generalizable data visualizations in encapsulated components. 
+`@springmatter/dataviz` requires Vue CLI 3 to work properly. We recommend you install via npm.
 
 ## Install 
 ```
