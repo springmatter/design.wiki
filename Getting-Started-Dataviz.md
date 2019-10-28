@@ -1,4 +1,5 @@
 ## Install 
+'''npm install @springmatter/dataviz'''
 
 ## Import
 Import the components into your main file and register the them. This must be done before calling `new Vue()`.
