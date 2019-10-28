@@ -11,4 +11,4 @@
 | Prop | Required | Type | Valid | Description |
 | ---- | ---------| ---- | ----- | ----------- |
 | `xType` | yes | String | `date` `number` | Determines whether a date-time should be parsed from the string|
-| `xValues` | yes | Array | Any number or [javascript date-time format] (https://www.w3schools.com/js/js_date_formats.asp)  | An array of 'x' values to associate with each array in yValues |
+| `xValues` | yes | Array | Any number or [javascript date-time format](https://www.w3schools.com/js/js_date_formats.asp)  | An array of 'x' values to associate with each array in yValues |
