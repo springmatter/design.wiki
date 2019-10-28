@@ -16,4 +16,5 @@
 
 ### Dataviz
 * [Getting Started](https://github.com/springmatter/design/wiki/Getting-Started-with-Dataviz)
-* [Core Elements](https://github.com/springmatter/design/wiki/Dataviz-Core-Elements)
+* [Graphical Components](https://github.com/springmatter/design/wiki/Graphical-Components)
+  * [LinePlot](https://github.com/springmatter/design/wiki/LinePlot)
