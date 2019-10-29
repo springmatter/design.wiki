@@ -2,7 +2,7 @@ This package consists of generalizable, encapsulated components. Each component 
 
 ```html 
 <template>
- <div class='container>
+ <div class='container'>
   <Component props='NA'/>
  </div>
 </template>
