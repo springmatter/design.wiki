@@ -1,2 +1,2 @@
-This package consists of generalizable, encapsulated components. Each component will render with dimensions scalable to the surrounding div. **To avoid incomplete rendering, always place components within a div with a predefined width and height.**
+This package consists of generalizable, encapsulated components. Each component will render with dimensions scalable to the surrounding div. To avoid incomplete rendering, always place components within a div with a predefined width and height.
 
