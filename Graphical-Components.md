@@ -3,7 +3,7 @@ This package consists of generalizable, encapsulated components. Each component 
 ```html 
 <template>
  <div class='container'>
-  <Component props='NA'/>
+  <DatavizComponent props='example'/>
  </div>
 </template>
 
