@@ -5,12 +5,10 @@
 npm install @springmatter/dataviz
 ```
 ## Import
-Import the components into your main file and register the them. This must be done before calling `new Vue()`.
+Import components individually into your main file and register the them. This must be done before calling `new Vue()`.
 ```js
-import components from "@springmatter/dataviz";
-for (let c of components) {
-  Vue.component(c.name, c);
-}
+import LinePlot from "@springmatter/dataviz/LinePlot.vue";
+Vue.component(LinePlot.name, LinePlot);
 
 new Vue({ ... });
 ```
