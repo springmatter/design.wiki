@@ -7,6 +7,9 @@
   expandable
 >
   Content
+  <template #below-fold>
+    Content to show upon expanding card.
+  </template>
 </SmCard>
 ```
 | Prop | Required | Type | Valid | Description |
