@@ -4,6 +4,7 @@
   subtitle="Subtitle"
   sidetitle="SideTitle"
   modal
+  expandable
 >
   Content
 </SmCard>
