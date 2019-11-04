@@ -13,6 +13,8 @@
   * [SmIcon](https://github.com/springmatter/design/wiki/SmIcon)
   * [SmLoading](https://github.com/springmatter/design/wiki/SmLoading)
   * [SmTag](https://github.com/springmatter/design/wiki/SmTag)
+  * [SmDropdown](https://github.com/springmatter/design/wiki/SmDropdown)
+  * [SmSearch](https://github.com/springmatter/design/wiki/SmSearch)
 
 ### Dataviz
 * [Getting Started](https://github.com/springmatter/design/wiki/Getting-Started-with-Dataviz)
