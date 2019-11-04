@@ -28,7 +28,7 @@ If you put an `SmCard` inside of an `SmButton` or an `<a>`, it will automaticall
 
 If you use the `modal` prop, `SmCard` will display as a modal above all other content. It is the user's responsibility to show and hide the modal. It is best to use a boolean variable in your component's data object coupled with a simple `v-if` directive directly on the `SmCard`
 
-An `expandable` card should be wrapped with a div of defined width to maintain a constant width upon expanding. The slot for extra content can be accessed with `#below-fold` in the template tag. 
+An `expandable` card should be wrapped with a div of defined width to maintain a constant width upon expanding. The slot for extra content can be accessed with `#below-fold` in the template tag. Click anywhere on the card to expand or contract. 
 
 Here's what basic cards look like:
 
