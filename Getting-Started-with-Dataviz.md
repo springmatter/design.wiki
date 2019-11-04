@@ -5,12 +5,13 @@
 npm install @springmatter/dataviz
 ```
 ## Import
-Import components individually into your main file and register the them. This must be done before calling `new Vue()`.
+Import components individually wherever you want to use them. Be sure to register any components you import.
+
 ```js
 import LinePlot from "@springmatter/dataviz/LinePlot.vue";
-Vue.component(LinePlot.name, LinePlot);
-
-new Vue({ ... });
+export default {
+  components: {
+    LinePlot
+  }
+}
 ```
-
-All the components and CSS will then be globally available to all Vue components under your root.
