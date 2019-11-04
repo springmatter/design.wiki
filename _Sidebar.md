@@ -1,5 +1,5 @@
 ### Components
-* [Getting Started](https://github.com/springmatter/design/wiki/Getting-Started)
+* [Getting Started](https://github.com/springmatter/design/wiki/Getting-Started-with-Components)
 * [Core Elements](https://github.com/springmatter/design/wiki/Core-Elements)
 * [CSS Utility Classes](https://github.com/springmatter/design/wiki/CSS-Utility-Classes)
 * [Layout Components](https://github.com/springmatter/design/wiki/Layout-Components)
