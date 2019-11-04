@@ -14,6 +14,7 @@
 | `subtitle` | no | String | any string | Card subtitle |
 | `sidetitle` | no | String | any string | Card sidetitle |
 | `modal` | no | Boolean | -- | Displays the card as a modal popup |
+| `expandable` | no | Boolean | -- | Adds functionality to expand and compress card |
 
 `SmCard` is fundamentally a div with a border with some optional titles. It is a fundamental building block to all apps designed with `@springmatter/design`. Cards have two primary purposes. The first is to contain medium/large amounts of information that are supposed to be sectioned off from the main content. The second is to encapsulate small chunks of information that will typically be displayed in a list. You should almost never use a card to contain your main content, since this results in a nauseating double frame and disturbs the hierarchy of the information.
 
