@@ -32,7 +32,7 @@ An `expandable` card should be wrapped with a div of defined width to maintain a
 
 Here's what basic cards look like:
 
-![cards](https://user-images.githubusercontent.com/26697716/68156024-ea7efe80-ff18-11e9-8dcc-f28754746c93.png)
+![cards](https://user-images.githubusercontent.com/26697716/68156134-3467e480-ff19-11e9-95c5-2a3fd963a5d5.png)
 
 And here's some examples of cards in the wild:
 
