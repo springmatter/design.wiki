@@ -2,7 +2,8 @@
 <SmDropdown
   v-model="selection"
   :targets="['frangula alnus','lythrum salicaria', 'alliaria petiolata']"
-  searchable />
+  searchable 
+/>
 ```
 | Prop | Required | Type | Valid | Description |
 | ---- | -------- | ---- | ----- | ----------- |
