@@ -20,3 +20,4 @@
 * [Getting Started](https://github.com/springmatter/design/wiki/Getting-Started-with-Dataviz)
 * [Graphical Components](https://github.com/springmatter/design/wiki/Graphical-Components)
   * [LinePlot](https://github.com/springmatter/design/wiki/LinePlot)
+  * [Heatmap](https://github.com/springmatter/design/wiki/Heatmap)
