@@ -8,7 +8,7 @@
 ```
 | Prop | Required | Type | Valid | Description |
 | ---- | -------- | ---- | ----- | ----------- |
-| `targets` | yes | List of Strings or List of Dictionaries| -- | A list of searchable elements |
+| `targets` | yes | List of Strings or List of Dictionaries| A list of a consistent type, of any strings or any dictionary where all dictionaries have the same keys | A list of searchable elements |
 
 
 `SmSearch` provides [Fuse.js](https://fusejs.io) search functionality over a list of strings or a list of dictionaries, returning the same type as provided. The component defines the following `options` to be used with the Fuse instance. 
