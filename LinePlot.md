@@ -14,7 +14,7 @@
 | `xValues` | yes | Array | any numbers or [date-times](https://www.w3schools.com/js/js_date_formats.asp)  | An array of 'x' values, ordered such that a line will connect consecutive values |
 | `yValues` | yes | Array of Arrays | any numbers | This array can hold any number of arrays where each will define a line when paired with the xValues, requiring that each array matches the xValues array in length |
 | `yLabels` | yes | String | any strings | Identifies labels for each yValues array in the same indexed order |
-| `dualAxis` | no | Boolean | `dualAxis` | Flag for creating two 'y' axes |
+| `dualAxis` | no | Boolean | -- | Flag for creating two 'y' axes |
 
 The dualAxis flag has limited functionality, requiring that there are only two lines defined. LinePlot also includes functionality for tooltips upon hover. 
 
