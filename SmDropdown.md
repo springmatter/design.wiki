@@ -7,7 +7,7 @@
 ```
 | Prop | Required | Type | Valid | Description |
 | ---- | -------- | ---- | ----- | ----------- |
-| `targets` | yes | List of Strings | -- | A list of selectable elements |
+| `targets` | yes | List of Strings | any strings | A list of selectable elements |
 | `searchable` | no | Boolean | -- | Adds `SmSearch` functionality over the list of targets |
 
 
