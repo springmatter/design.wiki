@@ -19,4 +19,4 @@
 The dualAxis flag has limited functionality, requiring that there are only two lines defined. LinePlot also includes functionality for tooltips upon hover, and line isolation when hovering over the labels. 
 
 The following image is a screenshot for the code sample above. 
-![LinePlot Example](https://user-images.githubusercontent.com/26697716/67722087-a5a21780-f9ae-11e9-90e7-b690dfe0a185.png)
+![LinePlot Example](https://user-images.githubusercontent.com/26697716/68717828-bdb09400-0575-11ea-9d5e-d3d2873af90a.png)
